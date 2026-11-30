@@ -33,7 +33,7 @@ import SwiftUI
     func next(){guard !deck.isEmpty else{return};index=(index+1)%deck.count;revealed=false}
     func previous(){guard !deck.isEmpty else{return};index=(index-1+deck.count)%deck.count;revealed=false}
     func reset(){index=0;revealed=false}
-    func counts(_ l:String)->(known:Int,review:Int,total:Int){let a=vocab.filter{$0.level==l};return(a.filter{mark(for:$0)==.known}.count,a.filter{mark(for:$0)==.review}.count,a.count)}
+    func counts(_ l:String)->(known:Int,review:Int,total:Int){let a=vocab.filter{$0.level==l};return(a.filter{mark(for:$0) == .known}.count,a.filter{mark(for:$0) == .review}.count,a.count)}
     func startQuiz(){guard let q=(vocab.filter{$0.level==level || level=="Tous"}.shuffled().first)else{return};quizQuestion=q;quizOptions=([q.meaning]+vocab.filter{$0.id != q.id}.shuffled().prefix(3).map{$0.meaning}).shuffled();quizAnswer=nil}
     func answerQuiz(_ a:String){guard quizAnswer==nil,let q=quizQuestion else{return};quizAnswer=a;quizCount+=1;if a==q.meaning{quizScore+=1}}
     func startExam(){let pool=vocab.filter{$0.level==level || level=="Tous"}.shuffled();guard let q=pool.first else{return};examQuestion=q;let correct:String;switch examMode{case "FR → JP":correct=q.word;case "Kanji → kana":correct=q.reading;case "Kana → kanji":correct=q.word;default:correct=q.meaning};let wrong=pool.filter{$0.id != q.id}.prefix(3).map{v -> String in switch examMode{case "FR → JP":return v.word;case "Kanji → kana":return v.reading;case "Kana → kanji":return v.word;default:return v.meaning}};examOptions=([correct]+wrong).shuffled();examAnswer=nil}
