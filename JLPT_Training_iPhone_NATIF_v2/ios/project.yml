@@ -1,0 +1,23 @@
+name: FlashcardsJLPT
+options:
+  bundleIdPrefix: fr.personnel
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  FlashcardsJLPT:
+    type: application
+    platform: iOS
+    sources:
+      - path: FlashcardsJLPT
+    resources:
+      - path: Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: fr.personnel.flashcardsjlpt
+        PRODUCT_NAME: JLPT Training
+        SWIFT_VERSION: 5.0
+        TARGETED_DEVICE_FAMILY: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: JLPT Training
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGNING_ALLOWED: NO

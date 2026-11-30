@@ -1,0 +1,330 @@
+[
+  {
+    "nom": "Forme ます",
+    "niveau": "N5",
+    "construction": "Base en ます",
+    "sens": "Forme polie du présent ou du futur.",
+    "ex": "毎日、日本語を勉強します。",
+    "fr": "J’étudie le japonais tous les jours."
+  },
+  {
+    "nom": "Forme ません",
+    "niveau": "N5",
+    "construction": "Base en ます + ません",
+    "sens": "Négation polie au présent ou au futur.",
+    "ex": "今日は働きません。",
+    "fr": "Je ne travaille pas aujourd’hui."
+  },
+  {
+    "nom": "Forme ました",
+    "niveau": "N5",
+    "construction": "Base en ます + ました",
+    "sens": "Passé poli affirmatif.",
+    "ex": "昨日、本を読みました。",
+    "fr": "J’ai lu un livre hier."
+  },
+  {
+    "nom": "Forme ませんでした",
+    "niveau": "N5",
+    "construction": "Base en ます + ませんでした",
+    "sens": "Passé poli négatif.",
+    "ex": "朝ご飯を食べませんでした。",
+    "fr": "Je n’ai pas pris de petit-déjeuner."
+  },
+  {
+    "nom": "Forme て",
+    "niveau": "N5",
+    "construction": "Godan : changement de terminaison ; ichidan : enlever る + て ; irréguliers : する→して, 来る→来て",
+    "sens": "Relier des actions, demander, ou construire plusieurs formes grammaticales.",
+    "ex": "ご飯を食べて、学校へ行きます。",
+    "fr": "Je mange puis je vais à l’école."
+  },
+  {
+    "nom": "Forme た",
+    "niveau": "N5",
+    "construction": "Même règle que la forme て, avec て→た et で→だ",
+    "sens": "Passé neutre affirmatif.",
+    "ex": "昨日、映画を見た。",
+    "fr": "J’ai regardé un film hier."
+  },
+  {
+    "nom": "Forme ない",
+    "niveau": "N5",
+    "construction": "Godan : dernière syllabe en ligne あ + ない ; ichidan : enlever る + ない ; する→しない ; 来る→こない",
+    "sens": "Négation neutre.",
+    "ex": "肉を食べない。",
+    "fr": "Je ne mange pas de viande."
+  },
+  {
+    "nom": "Forme なかった",
+    "niveau": "N5",
+    "construction": "Forme ない avec い remplacé par かった",
+    "sens": "Passé négatif neutre.",
+    "ex": "昨日は勉強しなかった。",
+    "fr": "Je n’ai pas étudié hier."
+  },
+  {
+    "nom": "Forme dictionnaire",
+    "niveau": "N5",
+    "construction": "Forme neutre du verbe (食べる、書く、する…)",
+    "sens": "Forme de base, utilisée dans les propositions neutres et avant certaines structures.",
+    "ex": "日本語を話す。",
+    "fr": "Je parle japonais."
+  },
+  {
+    "nom": "Adjectif en い : négatif",
+    "niveau": "N5",
+    "construction": "Remplacer い par くない",
+    "sens": "Exprimer qu’une qualité n’est pas présente.",
+    "ex": "この店は高くない。",
+    "fr": "Ce magasin n’est pas cher."
+  },
+  {
+    "nom": "Adjectif en い : passé",
+    "niveau": "N5",
+    "construction": "Remplacer い par かった",
+    "sens": "Exprimer une qualité dans le passé.",
+    "ex": "昨日は暑かった。",
+    "fr": "Hier, il faisait chaud."
+  },
+  {
+    "nom": "Adjectif en な : négatif",
+    "niveau": "N5",
+    "construction": "Ajouter じゃない (ou ではない)",
+    "sens": "Négation d’un adjectif en な ou d’un nom.",
+    "ex": "この町は静かじゃない。",
+    "fr": "Cette ville n’est pas calme."
+  },
+  {
+    "nom": "Adjectif en な : passé",
+    "niveau": "N5",
+    "construction": "Ajouter だった",
+    "sens": "Passé d’un adjectif en な ou d’un nom.",
+    "ex": "昔、この町は静かだった。",
+    "fr": "Autrefois, cette ville était calme."
+  },
+  {
+    "nom": "てください",
+    "niveau": "N5",
+    "construction": "Forme て + ください",
+    "sens": "Demande polie : veuillez… / faites… s’il vous plaît.",
+    "ex": "ここに名前を書いてください。",
+    "fr": "Veuillez écrire votre nom ici."
+  },
+  {
+    "nom": "てもいいです",
+    "niveau": "N5",
+    "construction": "Forme て + もいいです",
+    "sens": "Permission : on peut…",
+    "ex": "ここで写真を撮ってもいいです。",
+    "fr": "On peut prendre des photos ici."
+  },
+  {
+    "nom": "てはいけません",
+    "niveau": "N5",
+    "construction": "Forme て + はいけません",
+    "sens": "Interdiction : il ne faut pas…",
+    "ex": "ここでタバコを吸ってはいけません。",
+    "fr": "Il ne faut pas fumer ici."
+  },
+  {
+    "nom": "たい",
+    "niveau": "N5",
+    "construction": "Base en ます sans ます + たい",
+    "sens": "Exprimer ce que l’on souhaite faire.",
+    "ex": "日本へ行きたいです。",
+    "fr": "Je veux aller au Japon."
+  },
+  {
+    "nom": "ことがある",
+    "niveau": "N4",
+    "construction": "Forme た + ことがある",
+    "sens": "Avoir déjà vécu une expérience.",
+    "ex": "日本へ行ったことがあります。",
+    "fr": "Je suis déjà allé au Japon."
+  },
+  {
+    "nom": "ことができる",
+    "niveau": "N4",
+    "construction": "Verbe forme dictionnaire + ことができる",
+    "sens": "Exprimer une capacité ou une possibilité.",
+    "ex": "漢字を読むことができます。",
+    "fr": "Je sais lire les kanji."
+  },
+  {
+    "nom": "可能形 (forme potentielle)",
+    "niveau": "N4",
+    "construction": "Ichidan : る→られる ; godan : dernière syllabe en ligne え + る ; する→できる ; 来る→こられる",
+    "sens": "Pouvoir faire quelque chose ; exprime la capacité ou la possibilité.",
+    "ex": "一人で料理ができます。",
+    "fr": "Je peux cuisiner seul."
+  },
+  {
+    "nom": "ないでください",
+    "niveau": "N4",
+    "construction": "Forme ない + でください",
+    "sens": "Demander poliment de ne pas faire quelque chose.",
+    "ex": "心配しないでください。",
+    "fr": "Ne vous inquiétez pas, s’il vous plaît."
+  },
+  {
+    "nom": "なくてもいい",
+    "niveau": "N4",
+    "construction": "Forme ない sans い + くてもいい",
+    "sens": "Exprimer qu’une action n’est pas obligatoire.",
+    "ex": "明日は来なくてもいいです。",
+    "fr": "Vous n’êtes pas obligé de venir demain."
+  },
+  {
+    "nom": "なければならない",
+    "niveau": "N4",
+    "construction": "Forme ない sans い + ければならない",
+    "sens": "Obligation : devoir faire quelque chose.",
+    "ex": "薬を飲まなければなりません。",
+    "fr": "Je dois prendre le médicament."
+  },
+  {
+    "nom": "なくてはいけない",
+    "niveau": "N4",
+    "construction": "Forme ない sans い + くてはいけない",
+    "sens": "Obligation : il faut absolument…",
+    "ex": "早く帰らなくてはいけません。",
+    "fr": "Je dois rentrer tôt."
+  },
+  {
+    "nom": "たほうがいい",
+    "niveau": "N4",
+    "construction": "Forme た + ほうがいい",
+    "sens": "Conseiller de faire quelque chose.",
+    "ex": "病院へ行ったほうがいいです。",
+    "fr": "Vous devriez aller à l’hôpital."
+  },
+  {
+    "nom": "ないほうがいい",
+    "niveau": "N4",
+    "construction": "Forme ない + ほうがいい",
+    "sens": "Conseiller de ne pas faire quelque chose.",
+    "ex": "夜遅く食べないほうがいいです。",
+    "fr": "Il vaut mieux ne pas manger tard le soir."
+  },
+  {
+    "nom": "と思う",
+    "niveau": "N4",
+    "construction": "Phrase neutre + と思う",
+    "sens": "Exprimer une pensée ou une opinion : je pense que…",
+    "ex": "明日は雨が降ると思います。",
+    "fr": "Je pense qu’il pleuvra demain."
+  },
+  {
+    "nom": "と言う",
+    "niveau": "N4",
+    "construction": "Citation + と言う",
+    "sens": "Rapporter des paroles ou nommer quelque chose.",
+    "ex": "田中さんは行かないと言いました。",
+    "fr": "Tanaka a dit qu’il n’irait pas."
+  },
+  {
+    "nom": "たり〜たりする",
+    "niveau": "N4",
+    "construction": "Forme た + り, répétée pour citer des exemples",
+    "sens": "Énumérer des actions représentatives : faire des choses comme…",
+    "ex": "休みの日は本を読んだり、映画を見たりします。",
+    "fr": "Les jours de repos, je fais des choses comme lire ou regarder des films."
+  },
+  {
+    "nom": "ながら",
+    "niveau": "N4",
+    "construction": "Base en ます sans ます + ながら",
+    "sens": "Faire deux actions simultanément.",
+    "ex": "音楽を聞きながら勉強します。",
+    "fr": "J’étudie en écoutant de la musique."
+  },
+  {
+    "nom": "しえき形 (causatif)",
+    "niveau": "N4/N3",
+    "construction": "Godan : ligne あ + せる ; ichidan : る→させる ; する→させる ; 来る→こさせる",
+    "sens": "Faire faire ou laisser faire une action ; le contexte précise la nuance.",
+    "ex": "母は子供に野菜を食べさせました。",
+    "fr": "La mère a fait manger des légumes à son enfant."
+  },
+  {
+    "nom": "受身形 (passif)",
+    "niveau": "N3",
+    "construction": "Godan : ligne あ + れる ; ichidan : る→られる ; する→される ; 来る→こられる",
+    "sens": "Subir l’action ; être fait par quelqu’un.",
+    "ex": "私は先生にほめられました。",
+    "fr": "J’ai été félicité par le professeur."
+  },
+  {
+    "nom": "使役受身形 (causatif-passif)",
+    "niveau": "N3",
+    "construction": "Godan : ligne あ + される (souvent forme contractée) ; ichidan : る→させられる ; する→させられる",
+    "sens": "Être forcé de faire quelque chose.",
+    "ex": "私は毎日残業させられます。",
+    "fr": "Je suis forcé de faire des heures supplémentaires tous les jours."
+  },
+  {
+    "nom": "ば conditionnel",
+    "niveau": "N4",
+    "construction": "Godan : dernière syllabe en ligne え + ば ; ichidan : る→れば ; ない→なければ",
+    "sens": "Si… alors… ; présente une condition.",
+    "ex": "時間があれば、行きます。",
+    "fr": "Si j’ai le temps, j’irai."
+  },
+  {
+    "nom": "たら conditionnel",
+    "niveau": "N4",
+    "construction": "Forme た + ら",
+    "sens": "Si / quand une condition est réalisée.",
+    "ex": "家に帰ったら、電話します。",
+    "fr": "Quand je serai rentré, je téléphonerai."
+  },
+  {
+    "nom": "なら",
+    "niveau": "N3",
+    "construction": "Nom ou phrase neutre + なら",
+    "sens": "Si c’est le cas ; quant à… ; en supposant que…",
+    "ex": "日本へ行くなら、京都がおすすめです。",
+    "fr": "Si tu vas au Japon, je te recommande Kyoto."
+  },
+  {
+    "nom": "のに",
+    "niveau": "N3",
+    "construction": "Phrase neutre + のに",
+    "sens": "Exprimer un contraste ou un regret : alors que / pourtant.",
+    "ex": "勉強したのに、忘れました。",
+    "fr": "Alors que j’ai étudié, j’ai oublié."
+  },
+  {
+    "nom": "はずだ",
+    "niveau": "N3",
+    "construction": "Phrase neutre + はずだ",
+    "sens": "Attente logique : être censé / devrait normalement…",
+    "ex": "彼はもう着いたはずです。",
+    "fr": "Il est normalement déjà arrivé."
+  },
+  {
+    "nom": "わけではない",
+    "niveau": "N2",
+    "construction": "Phrase neutre + わけではない",
+    "sens": "Nuancer une affirmation : cela ne signifie pas que…",
+    "ex": "嫌いなわけではありません。",
+    "fr": "Cela ne veut pas dire que je n’aime pas."
+  },
+  {
+    "nom": "に違いない",
+    "niveau": "N2",
+    "construction": "Phrase neutre + に違いない",
+    "sens": "Forte certitude : cela ne fait aucun doute que…",
+    "ex": "彼は知っているに違いない。",
+    "fr": "Il est certain qu’il le sait."
+  },
+  {
+    "nom": "ものの",
+    "niveau": "N1",
+    "construction": "Phrase neutre + ものの",
+    "sens": "Concession soutenue : bien que / quoique.",
+    "ex": "買ったものの、まだ使っていない。",
+    "fr": "Bien que je l’aie acheté, je ne l’ai pas encore utilisé."
+  }
+]

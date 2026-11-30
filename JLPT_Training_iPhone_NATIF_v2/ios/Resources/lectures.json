@@ -1,0 +1,97 @@
+[
+  {
+    "id": "n5_hikaru",
+    "niveau": "N5",
+    "titre_jp": "ひかる",
+    "titre_fr": "Ce qui brille",
+    "auteur": "新美 南吉 (Niimi Nankichi)",
+    "annee_deces": 1943,
+    "genre": "Poème / lecture courte",
+    "resume_fr": "Un poème très court qui décrit les choses qui brillent pendant la journée : les objets, les arbres, les voix et la cour de l'école.",
+    "vocabulaire": [
+      "ひる — journée / midi",
+      "ひかる — briller",
+      "ぼうし — chapeau",
+      "こうてい — cour d'école"
+    ],
+    "texte_url": "https://www.aozora.gr.jp/cards/000121/files/45087_41649.html",
+    "carte_url": "https://www.aozora.gr.jp/cards/000121/card45087.html",
+    "classement_url": "https://yomimaru.app/library/text/hikaru-fW53hs"
+  },
+  {
+    "id": "n4_amedama",
+    "niveau": "N4",
+    "titre_jp": "飴だま",
+    "titre_fr": "Le bonbon",
+    "auteur": "新美 南吉 (Niimi Nankichi)",
+    "annee_deces": 1943,
+    "genre": "Nouvelle",
+    "resume_fr": "Dans une barque, un samouraï somnole près d'une mère et de ses deux enfants. Une dispute autour d'un bonbon va révéler sa gentillesse inattendue.",
+    "vocabulaire": [
+      "飴だま（あめだま）— bonbon",
+      "舟（ふね）— barque",
+      "侍（さむらい）— samouraï",
+      "刀（かたな）— sabre"
+    ],
+    "texte_url": "https://www.aozora.gr.jp/cards/000121/files/4723_13209.html",
+    "carte_url": "https://www.aozora.gr.jp/cards/000121/card4723.html",
+    "classement_url": "https://yomimaru.app/library/text/amedama-jYAKmK"
+  },
+  {
+    "id": "n3_mujina",
+    "niveau": "N3",
+    "titre_jp": "貉",
+    "titre_fr": "Mujina — Le sans-visage",
+    "auteur": "小泉 八雲 (Koizumi Yakumo / Lafcadio Hearn)",
+    "annee_deces": 1904,
+    "genre": "Conte fantastique / folklore",
+    "resume_fr": "Un marchand croise une femme qui pleure au bord d'un fossé, sur une route sombre de Tokyo. Lorsqu'elle se retourne, il découvre une apparition sans visage.",
+    "vocabulaire": [
+      "貉（むじな）— mujina, esprit métamorphe",
+      "濠（ほり）— fossé / douve",
+      "夜（よる）— nuit",
+      "商人（しょうにん）— marchand"
+    ],
+    "texte_url": "https://www.aozora.gr.jp/cards/000258/files/42928_15332.html",
+    "carte_url": "https://www.aozora.gr.jp/cards/000258/card42928.html",
+    "classement_url": "https://yomimaru.app/library/text/mujina-cxOFvQ"
+  },
+  {
+    "id": "n2_kumo_no_ito",
+    "niveau": "N2",
+    "titre_jp": "蜘蛛の糸",
+    "titre_fr": "Le fil de l'araignée",
+    "auteur": "芥川 竜之介 (Akutagawa Ryūnosuke)",
+    "annee_deces": 1927,
+    "genre": "Nouvelle / parabole",
+    "resume_fr": "Bouddha aperçoit en enfer un criminel qui avait autrefois épargné une araignée. Il lui offre une chance de remonter au paradis grâce à un fil, mais l'égoïsme menace cette délivrance.",
+    "vocabulaire": [
+      "蜘蛛（くも）— araignée",
+      "糸（いと）— fil",
+      "極楽（ごくらく）— paradis bouddhique",
+      "地獄（じごく）— enfer"
+    ],
+    "texte_url": "https://www.aozora.gr.jp/cards/000879/files/92_14545.html",
+    "carte_url": "https://www.aozora.gr.jp/cards/000879/card92.html",
+    "classement_url": "https://yomimaru.app/library/text/kumo-no-ito-SgTRe1"
+  },
+  {
+    "id": "n1_chochin",
+    "niveau": "N1",
+    "titre_jp": "提灯",
+    "titre_fr": "La lanterne",
+    "auteur": "田中 貢太郎 (Tanaka Kōtarō)",
+    "annee_deces": 1941,
+    "genre": "Nouvelle fantastique / kaidan",
+    "resume_fr": "Lors d'une escapade nocturne, un groupe d'amis entend le récit inquiétant d'une lanterne mystérieuse. Leur voyage vers une auberge au bord de la mer prend une tournure surnaturelle.",
+    "vocabulaire": [
+      "提灯（ちょうちん）— lanterne japonaise",
+      "連中（れんちゅう）— bande / groupe",
+      "怪談（かいだん）— récit fantastique",
+      "海岸（かいがん）— côte"
+    ],
+    "texte_url": "https://www.aozora.gr.jp/cards/000154/files/42343_50574.html",
+    "carte_url": "https://www.aozora.gr.jp/cards/000154/card42343.html",
+    "classement_url": "https://yomimaru.app/library/text/chochin-zsrhFJ"
+  }
+]

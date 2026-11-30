@@ -1,0 +1,130 @@
+[
+  [
+    "だから",
+    "N5",
+    "donc ; c’est pourquoi",
+    "Exprime une conséquence.",
+    "雨です。だから、出かけません。",
+    "Il pleut. C’est pourquoi je ne sors pas."
+  ],
+  [
+    "でも",
+    "N5",
+    "mais ; cependant",
+    "Introduit une opposition, souvent à l’oral.",
+    "高いです。でも、買います。",
+    "C’est cher. Mais je vais l’acheter."
+  ],
+  [
+    "そして",
+    "N5",
+    "et puis ; ensuite",
+    "Ajoute une information ou une action.",
+    "朝ご飯を食べました。そして、学校へ行きました。",
+    "J’ai pris le petit-déjeuner. Ensuite, je suis allé à l’école."
+  ],
+  [
+    "それから",
+    "N5",
+    "après cela ; ensuite",
+    "Indique la suite chronologique.",
+    "仕事をしました。それから、帰りました。",
+    "J’ai travaillé. Après cela, je suis rentré."
+  ],
+  [
+    "しかし",
+    "N4",
+    "cependant ; toutefois",
+    "Opposition plus formelle que でも.",
+    "便利です。しかし、高すぎます。",
+    "C’est pratique. Cependant, c’est trop cher."
+  ],
+  [
+    "それに",
+    "N4",
+    "de plus ; en outre",
+    "Ajoute un argument ou un élément.",
+    "この店は安いです。それに、おいしいです。",
+    "Ce magasin est bon marché. En plus, c’est bon."
+  ],
+  [
+    "それで",
+    "N4",
+    "alors ; c’est pour cela",
+    "Relie une cause à son résultat.",
+    "電車が遅れました。それで、遅刻しました。",
+    "Le train a eu du retard. C’est pour cela que je suis arrivé en retard."
+  ],
+  [
+    "ところで",
+    "N4",
+    "au fait ; à propos",
+    "Introduit un nouveau sujet.",
+    "ところで、明日は暇ですか。",
+    "Au fait, tu es libre demain ?"
+  ],
+  [
+    "つまり",
+    "N3",
+    "autrement dit ; en résumé",
+    "Reformule ou résume.",
+    "つまり、もう一度やる必要があります。",
+    "Autrement dit, il faut recommencer."
+  ],
+  [
+    "例えば",
+    "N3",
+    "par exemple",
+    "Introduit un exemple.",
+    "例えば、日本語や英語を勉強しています。",
+    "Par exemple, j’étudie le japonais et l’anglais."
+  ],
+  [
+    "一方",
+    "N3",
+    "d’un autre côté ; tandis que",
+    "Présente un contraste entre deux aspects.",
+    "兄は会社員です。一方、弟は学生です。",
+    "Mon grand frère est employé. D’un autre côté, mon petit frère est étudiant."
+  ],
+  [
+    "そのため",
+    "N3",
+    "pour cette raison ; par conséquent",
+    "Relie une situation à sa conséquence.",
+    "大雨でした。そのため、試合は中止です。",
+    "Il y avait de fortes pluies. Pour cette raison, le match est annulé."
+  ],
+  [
+    "したがって",
+    "N2",
+    "par conséquent ; en conséquence",
+    "Connecteur logique plutôt formel.",
+    "証拠がありません。したがって、判断できません。",
+    "Il n’y a pas de preuve. Par conséquent, nous ne pouvons pas trancher."
+  ],
+  [
+    "ところが",
+    "N2",
+    "pourtant ; or",
+    "Introduit un résultat inattendu.",
+    "簡単だと思いました。ところが、とても難しかったです。",
+    "Je pensais que ce serait facile. Pourtant, c’était très difficile."
+  ],
+  [
+    "なお",
+    "N2",
+    "par ailleurs ; à noter que",
+    "Ajoute une précision, souvent dans un registre formel.",
+    "なお、受付は五時までです。",
+    "À noter que l’accueil est ouvert jusqu’à 17 h."
+  ],
+  [
+    "もっとも",
+    "N1",
+    "cela dit ; toutefois",
+    "Apporte une réserve ou une nuance.",
+    "賛成です。もっとも、条件があります。",
+    "Je suis d’accord. Cela dit, il y a des conditions."
+  ]
+]
