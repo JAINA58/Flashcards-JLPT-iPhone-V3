@@ -1,28 +1,31 @@
 
-name: Build iPhone IPA
+name: Build JLPT Training IPA
 
 on:
   workflow_dispatch:
   push:
     branches:
       - main
+    paths:
+      - "JLPT_Training_iPhone_NATIF_v2/ios/**"
+      - ".github/workflows/build-ipa.yml"
 
 jobs:
   build:
     runs-on: macos-15
 
     steps:
-      - name: Recuperer le depot
+      - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Installer XcodeGen
+      - name: Install XcodeGen
         run: brew install xcodegen
 
-      - name: Generer le projet Xcode
+      - name: Generate Xcode project
         working-directory: JLPT_Training_iPhone_NATIF_v2/ios
         run: xcodegen generate
 
-      - name: Compiler l'application
+      - name: Build app for iPhone
         working-directory: JLPT_Training_iPhone_NATIF_v2/ios
         run: |
           xcodebuild \
@@ -35,15 +38,26 @@ jobs:
             CODE_SIGNING_ALLOWED=NO \
             build
 
-      - name: Creer le fichier IPA
+      - name: Package IPA for SideStore
         working-directory: JLPT_Training_iPhone_NATIF_v2/ios
         run: |
+          set -e
+          APP_PATH="build/Build/Products/Release-iphoneos/JLPT Training.app"
+          test -d "$APP_PATH" || {
+            echo "App introuvable : $APP_PATH"
+            echo "Applications générées :"
+            find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" -print
+            exit 1
+          }
           mkdir -p Payload
-          cp -R "build/Build/Products/Release-iphoneos/JLPT Training.app" Payload/
-          zip -r FlashcardsJLPT_unsigned.ipa Payload
+          cp -R "$APP_PATH" Payload/
+          /usr/bin/zip -qry JLPT-Training-SideStore.ipa Payload
+          test -f JLPT-Training-SideStore.ipa
 
-      - name: Recuperer IPA
+      - name: Upload IPA
         uses: actions/upload-artifact@v4
         with:
-          name: FlashcardsJLPT-IPA
-          path: JLPT_Training_iPhone_NATIF_v2/ios/FlashcardsJLPT_unsigned.ipa
+          name: JLPT-Training-IPA-SideStore
+          path: JLPT_Training_iPhone_NATIF_v2/ios/JLPT-Training-SideStore.ipa
+          if-no-files-found: error
+          retention-days: 7
